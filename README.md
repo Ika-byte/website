@@ -39,7 +39,7 @@ Industri kecantikan dan perawatan diri berkembang sangat pesat, khususnya di kal
 ## Fitur & Isi Utama Website
 
 - **Halaman Depan Utama (Hero Section)**: Antarmuka pembuka dengan desain modern dan navigasi yang jelas.
-- **Katalog Style Makeup**: Pilihan rujukan gaya riasan populer seperti Soft Glam, Strawberry Makeup, dan Thai Makeup.
+- **Katalog Style Makeup**: Pilihan rujukan gaya riasan populer seperti Soft Glam, Strawberry, Thai, Douyin, Clean Look, dan lainnya.
 - **Modul Tutorial Interaktif**: Panduan langkah demi langkah dalam mengaplikasikan riasan wajah.
 - **Checklist Perlengkapan Wajib**: Daftar alat rias dan kuas dasar yang wajib dimiliki pemula.
 - **Rekomendasi Produk Pilihan**: Katalog produk kosmetik yang telah teruji dan direkomendasikan.
@@ -50,35 +50,85 @@ Industri kecantikan dan perawatan diri berkembang sangat pesat, khususnya di kal
 
 ## Jenis-Jenis Style Makeup
 
-Platform ini menampilkan tiga tren riasan wajah utama yang memiliki karakteristik unik:
+Platform ini menampilkan berbagai tren riasan wajah utama yang memiliki karakteristik unik:
 
 ### 1. Soft Glam Makeup
 Gaya riasan yang memberikan tampilan halus, anggun, dan elegan tanpa kesan terlalu berat.
 - **Karakteristik**: Penggunaan warna-warna netral seperti cokelat lembut, nude, dan peach.
-- **Highlight**: Blending eyeshadow yang halus, contouring tipis, serta lipstik nude dengan sentuhan satin atau satin-matte.
-- **Cocok Untuk**: Acara formal, wisuda, hingga penggunaan harian yang ingin terlihat rapi dan elegan.
+- **Highlight**: Blending eyeshadow yang halus, contouring tipis, serta lipstik nude.
+- **Cocok Untuk**: Acara formal, wisuda, hingga penggunaan harian yang ingin terlihat rapi.
 
-![Soft Glam Makeup Look](Softglam_makeup.jpeg)
+![Soft Glam Makeup Look](src/Softglam_makeup.jpeg)
 
 ---
 
 ### 2. Strawberry Makeup
 Tren riasan yang terinspirasi dari tampilan segar dan merona alami ala buah stroberi.
-- **Karakteristik**: Fokus utama pada perona pipi (blush on) berwarna merah muda terang yang dibaurkan di area pipi hingga menyeberang ke tulang hidung.
-- **Highlight**: Penambahan bintik-bintik buatan (faux freckles), tampilan kulit lembap berkilau (dewy skin), dan bibir Glossy bernuansa berry.
+- **Karakteristik**: Fokus utama pada perona pipi (blush on) berwarna merah muda terang.
+- **Highlight**: Bintik-bintik buatan (faux freckles), dewy skin berkilau, dan bibir glossy berry.
 - **Cocok Untuk**: Tampilan harian yang santai, kasual, dan terkesan awet muda.
 
-![Strawberry Makeup Look](Strawberry_makeup.jpeg)
+![Strawberry Makeup Look](src/Strawberry_makeup.jpeg)
 
 ---
 
 ### 3. Thai Makeup Look
 Gaya riasan khas Thailand yang memadukan keanggunan gaya Barat dengan nuansa alami khas Asia.
-- **Karakteristik**: Riasan alis berserat alami (feathered eyebrows), riasan mata bernuansa hangat (bronze/coral), serta bulu mata lentik yang terpisah rapi.
-- **Highlight**: Efek perona pipi bernuansa sunkissed dan garis eyeliner tipis mengangkat sudut mata (soft cat eye).
-- **Cocok Untuk**: Foto studio, acara malam hari, maupun tampilan glamor sehari-hari.
+- **Karakteristik**: Riasan alis berserat alami (feathered eyebrows) dan riasan mata bernuansa hangat.
+- **Highlight**: Efek perona pipi sunkissed dan garis eyeliner tipis (soft cat eye).
+- **Cocok Untuk**: Foto studio, acara malam hari, maupun tampilan glamor harian.
 
-![Thai Makeup Look](Thai_make-up.jpeg)
+![Thai Makeup Look](src/Thai_make-up.jpeg)
+
+---
+
+### 4. Douyin Makeup Look
+Gaya riasan tren Asia Timur yang populer dengan tampilan wajah menggemaskan bagai boneka.
+- **Karakteristik**: Glitter/shimmer pada mata, riasan aegyosal menonjol, dan gradasi lipstik ombré.
+- **Highlight**: Bulu mata lentik terpisah (manhua lashes) dan blush on terfokus di bawah mata.
+- **Cocok Untuk**: Acara kasual, pesta tema, dan sesi foto kreatif.
+
+![Douyin Makeup Look](src/Douyin_make-up.jpeg)
+
+---
+
+### 5. Clean Look Makeup
+Riasan minimalis yang menonjolkan kecantikan alami kulit dengan efek *no-makeup makeup*.
+- **Karakteristik**: Kulit tampak sehat, terhidrasi, bersinar alami, dan alis rapi tersisir.
+- **Highlight**: Base makeup ringan (skin tint/cushion), concealer seperlunya, dan lip balm/gloss.
+- **Cocok Untuk**: Kegiatan sehari-hari, kerja, kuliah, dan tampilan yang terkesan tanpa usaha.
+
+![Clean Look Makeup](src/Clean_Look.jpeg)
+
+---
+
+### 6. Arabian Makeup Look
+Gaya riasan tegas dan dramatis dengan fokus utama pada ketajaman mata.
+- **Karakteristik**: Cut crease eyeshadow tebal, winged eyeliner tajam, dan smokey eyes berwarna dramatis.
+- **Highlight**: Alis yang terbingkai sempurna dan kontur wajah yang tegas memikat.
+- **Cocok Untuk**: Pesta malam, acara pernikahan, dan fashion show.
+
+![Arabian Makeup Look](src/Arabian_make-up.jpeg)
+
+---
+
+### 7. Baddie Makeup Look
+Gaya riasan yang memberikan kesan berani, percaya diri, dan modern (*edgy*).
+- **Karakteristik**: Contouring tegas, highlighter mencolok, alis tajam presisi, dan lipstik matte.
+- **Highlight**: Eyeliner tegas dipadukan dengan bulu mata palsu tebal.
+- **Cocok Untuk**: Acara malam, konser, maupun ajang mengekspresikan diri di media sosial.
+
+![Baddie Makeup Look](src/Baddie_make-up.jpeg)
+
+---
+
+### 8. Latina Makeup Look
+Gaya riasan hangat dan glamor khas Amerika Latin yang menonjolkan fitur wajah.
+- **Karakteristik**: Tampilan kulit matte hangat, lip liner cokelat terdefinisi dengan gloss, serta alis terbingkai tajam.
+- **Highlight**: Riasan mata warm smokey dengan aksentuasi kontur bronzy.
+- **Cocok Untuk**: Acara malam hari, Pesta, dan tampilan glamor yang berani.
+
+![Latina Makeup Look](src/Latina_make-up.jpeg)
 
 ---
 
@@ -87,50 +137,36 @@ Gaya riasan khas Thailand yang memadukan keanggunan gaya Barat dengan nuansa ala
 Berikut adalah dokumentasi tangkapan layar antarmuka dari setiap bagian website:
 
 ### 1. Halaman Depan Utama (Hero Section)
-> Tampilan pembuka website dengan navigasi utama yang bersih dan intuitif.
-
 ![Halaman Depan Utama](gambar%20halaman%20depan.png)
 
 ---
 
 ### 2. Pilihan Gaya & Style Makeup
-> Katalog inspirasi tampilan riasan seperti Soft Glam, Thai Look, dan Strawberry Makeup.
-
 ![Pilihan Makeup](pilihan%20makeup.png)
 
 ---
 
 ### 3. Panduan Tutorial Make-Up
-> Modul langkah demi langkah dalam mengaplikasikan riasan wajah secara mendetail.
-
 ![Tutorial Makeup](tutorial%20make-up.png)
 
 ---
 
 ### 4. Daftar Perlengkapan Wajib
-> Checklist perangkat dan kuas dasar yang esensial untuk riasan harian maupun profesional.
-
-![Perlengkapan Wajib](Perlengkapam%20wajib.png)
+![Perlengkapam Wajib](Perlengkapam%20wajib.png)
 
 ---
 
 ### 5. Rekomendasi Produk Kecantikan
-> Daftar produk pilihan terbaik yang direkomendasikan untuk menunjang hasil riasan maksimal.
-
 ![Rekomendasi Produk](Rekomendasi%20produk.png)
 
 ---
 
 ### 6. Fitur Keranjang Belanja
-> Antarmuka transaksi dan pemilihan barang belanjaan secara praktis.
-
 ![Keranjang Belanja](belanja.png)
 
 ---
 
 ### 7. Ulasan & Komentar Komunitas
-> Ruang diskusi interaktif tempat pengguna memberikan review produk dan feedback.
-
 ![Kolom Komentar](komentar.png)
 
 ---
@@ -140,7 +176,7 @@ Berikut adalah dokumentasi tangkapan layar antarmuka dari setiap bagian website:
 | Kategori | Teknologi / Asset | Keterangan |
 | :--- | :--- | :--- |
 | **Frontend** | HTML5, CSS3, JavaScript | Penyusun struktur, antarmuka, dan logika interaktif |
-| **Runtime Environment** | Node.js | Lingkungan eksekusi server JavaScript |
+| **Runtime Environment** | Node.js | Lingkungan eksekusi JavaScript |
 | **Package Manager** | npm (package.json) | Pengelola modul dan dependensi proyek |
 | **Version Control** | Git & GitHub | Manajemen versi dan repositori kode sumber |
 
@@ -153,20 +189,27 @@ WEBSITE/
 │
 ├── .git/                        # Repositori Git lokal
 ├── node_modules/                # Folder dependensi npm
-├── src/                         # Folder kode sumber (Source code UI/Logic)
+├── src/                         # Folder kode sumber & aset gambar makeup
+│   ├── index.html               # Halaman utama aplikasi
+│   ├── shop.html                # Halaman toko / e-commerce
+│   ├── reviews.js               # Logic / Script ulasan
+│   ├── Arabian_make-up.jpeg     # Foto inspirasi Arabian Look
+│   ├── Baddie_make-up.jpeg      # Foto inspirasi Baddie Look
+│   ├── Clean_Look.jpeg          # Foto inspirasi Clean Look
+│   ├── Douyin_make-up.jpeg      # Foto inspirasi Douyin Look
+│   ├── Latina_make-up.jpeg      # Foto inspirasi Latina Look
+│   ├── Softglam_makeup.jpeg     # Foto inspirasi Soft Glam
+│   ├── Strawberry_makeup.jpeg   # Foto inspirasi Strawberry Makeup
+│   └── Thai_make-up.jpeg        # Foto inspirasi Thai Makeup
 │
-├── Softglam_makeup.jpeg         # Foto inspirasi Soft Glam
-├── Strawberry_makeup.jpeg       # Foto inspirasi Strawberry Makeup
-├── Thai_make-up.jpeg            # Foto inspirasi Thai Makeup
+├── gambar halaman depan.png     # Screenshot UI Halaman Depan
+├── pilihan makeup.png           # Screenshot UI Katalog Makeup
+├── tutorial make-up.png         # Screenshot UI Tutorial
+├── Perlengkapam wajib.png       # Screenshot UI Alat Wajib
+├── Rekomendasi produk.png       # Screenshot UI Produk
+├── belanja.png                  # Screenshot UI Keranjang Belanja
+├── komentar.png                 # Screenshot UI Kolom Ulasan
 │
-├── gambar halaman depan.png     # Screenshot: Halaman Depan Utama
-├── pilihan makeup.png           # Screenshot: Katalog Style Makeup
-├── tutorial make-up.png         # Screenshot: Panduan Tutorial
-├── Perlengkapam wajib.png       # Screenshot: Daftar Peralatan Wajib
-├── Rekomendasi produk.png       # Screenshot: Rekomendasi Produk
-├── belanja.png                  # Screenshot: Fitur Belanja
-├── komentar.png                 # Screenshot: Kolom Ulasan & Komentar
-│
-├── package.json                 # Konfigurasi proyek & dependensi npm
+├── package.json                 # Konfigurasi proyek & npm script
 ├── package-lock.json            # Lockfile versi dependensi npm
 └── README.md                    # Dokumentasi lengkap proyek
