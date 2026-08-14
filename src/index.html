@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamour Glow - Tutorial & Rekomendasi Make-up</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(230, 230, 250, 0.8), rgba(128, 0, 128, 0.8));
+        }
+        .smooth-transform {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .smooth-transform:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        /* Styling untuk Modal */
+        #makeupModal.hidden {
+            display: none;
+        }
+        .modal-overlay {
+            transition: opacity 0.3s ease-in-out;
+        }
+        .modal-content {
+            transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-pink-50 text-gray-800">
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-rose-500">Glamour Glow</h1>
+            <div class="hidden md:flex space-x-8">
+                <a href="#looks" class="text-gray-600 hover:text-rose-500">Makeup Looks</a>
+                <a href="#tools" class="text-gray-600 hover:text-rose-500">Alat & Produk</a>
+                <a href="#recommendations" class="text-gray-600 hover:text-rose-500">Rekomendasi</a>
+                <a href="#reviews" class="text-gray-600 hover:text-rose-500">Review</a>
+                <a href="#contact" class="text-gray-600 hover:text-rose-500">Kontak</a>
+            </div>
+            <div class="md:hidden">
+                <button class="text-gray-600 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="relative h-[60vh] flex items-center justify-center text-white" style="background-image: url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=1920&auto=format&fit=crop'); background-size: cover; background-position: center;">
+            <div class="absolute inset-0 bg-black opacity-40"></div>
+            <div class="relative z-10 text-center px-4">
+                <h2 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">Temukan gaya make-upmu</h2>
+                <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto">Tutorial, tips, dan rekomendasi produk terbaik untuk setiap gaya make-up impianmu.</p>
+                <a href="#looks" class="bg-rose-500 hover:bg-rose-600 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300">Jelajahi Gaya</a>
+            </div>
+        </section>
+
+        <section id="looks" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h3 class="text-3xl font-bold text-center mb-2">Gaya Make-up Populer</h3>
+                <p class="text-center text-gray-600 mb-12">Dari clean girl yang natural hingga Baddie yang bold, temukan inspirasimu di sini.</p>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                    <div class="bg-pink-50 rounded-lg shadow-lg overflow-hidden text-center smooth-transform cursor-pointer makeup-look-card" data-look="Latina Makeup">
+                        <img src="Latina_make-up.jpeg" alt="Latina Makeup" class="w-full h-48 object-cover">
+                        <h4 class="font-semibold text-lg p-4">Latina Makeup</h4>
+                    </div>
+                    <div class="bg-pink-50 rounded-lg shadow-lg overflow-hidden text-center smooth-transform cursor-pointer makeup-look-card" data-look="Arabian Look">
+                        <img src="Arabian_make-up.jpeg" alt="Arabian Look" class="w-full h-48 object-cover">
+                        <h4 class="font-semibold text-lg p-4">Arabian Look</h4>
+                    </div>
+                    <div class="bg-pink-50 rounded-lg shadow-lg overflow-hidden text-center smooth-transform cursor-pointer makeup-look-card" data-look="Baddie Makeup">
+                        <img src="Baddie_make-up.jpeg" alt="Baddie Makeup" class="w-full h-48 object-cover">
+                        <h4 class="font-semibold text-lg p-4">Baddie Makeup</h4>
+                    </div>
+                    <div class="bg-pink-50 rounded-lg shadow-lg overflow-hidden text-center smooth-transform cursor-pointer makeup-look-card" data-look="Douyin Makeup">
+                        <img src="Douyin_make-up.jpeg" alt="Douyin Makeup" class="w-full h-48 object-cover">
+                        <h4 class="font-semibold text-lg p-4">Douyin Makeup</h4>
+                    </div>
+                    <div class="bg-pink-50 rounded-lg shadow-lg overflow-hidden text-center smooth-transform cursor-pointer makeup-look-card" data-look="Thai Makeup">
+                        <img src="Thai_make-up.jpeg" alt="Thai Makeup" class="w-full h-48 object-cover">
+                        <h4 class="font-semibold text-lg p-4">Thai Makeup</h4>
+                    </div>
+                    <div class="bg-pink-50 rounded-lg shadow-lg overflow-hidden text-center smooth-transform cursor-pointer makeup-look-card" data-look="Soft Glam Makeup">
+                        <img src="Softglam_makeup.jpeg" alt="Soft Glam Makeup" class="w-full h-48 object-cover">
+                        <h4 class="font-semibold text-lg p-4">Soft Glam Makeup</h4>
+                    </div>
+                    <div class="bg-pink-50 rounded-lg shadow-lg overflow-hidden text-center smooth-transform cursor-pointer makeup-look-card" data-look="Clean Girl Makeup">
+                        <img src="Clean_Look.jpeg" alt="Clean Girl Makeup" class="w-full h-48 object-cover">
+                        <h4 class="font-semibold text-lg p-4">Clean Girl Makeup</h4>
+                    </div>
+                    <div class="bg-pink-50 rounded-lg shadow-lg overflow-hidden text-center smooth-transform cursor-pointer makeup-look-card" data-look="Clean Girl Makeup">
+                        <img src="Strawberry_makeup.jpeg" alt="" class="w-full h-48 object-cover">
+                        <h4 class="font-semibold text-lg p-4">Strawberry makeup</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tools" class="py-20">
+            <div class="container mx-auto px-6">
+                <h3 class="text-3xl font-bold text-center mb-12">Perlengkapan Wajib Make-up</h3>
+                <div class="grid md:grid-cols-3 gap-10">
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <h4 class="text-xl font-bold text-rose-500 mb-4">Make-up Wajah</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li><strong>Dasar/Alas:</strong> Primer, Foundation, BB/CC Cream, Concealer</li>
+                            <li><strong>Setting:</strong> Setting Powder (Bedak), Setting Spray</li>
+                            <li><strong>Dimensi/Warna:</strong> Contour, Bronzer, Blush, Highlighter</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <h4 class="text-xl font-bold text-rose-500 mb-4">Make-up Mata</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li>Eyeshadow Primer</li>
+                            <li>Eyeshadow</li>
+                            <li>Eyeliner</li>
+                            <li>Mascara</li>
+                            <li>Produk Alis (Pensil/Pomade/Gel)</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <h4 class="text-xl font-bold text-rose-500 mb-4">Make-up Bibir</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li>Lip Balm</li>
+                            <li>Lip Liner</li>
+                            <li>Lipstick</li>
+                            <li>Lip Cream</li>
+                            <li>Lip Gloss & Lip Tint</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="recommendations" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                 <h3 class="text-3xl font-bold text-center mb-2">Rekomendasi Produk Pilihan</h3>
+                 <p class="text-center text-gray-600 mb-12">Produk favorit yang teruji kualitasnya dari brand lokal dan internasional.</p>
+                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                     <div class="bg-pink-50 rounded-lg shadow-lg p-6 text-center smooth-transform">
+                         <img src="powder.png" class="mx-auto mb-4 h-32 w-32 object-contain">
+                         <h4 class="font-bold text-lg">Bedak Tahan Lama</h4>
+                         <p class="text-rose-500 font-semibold">Make Over 🇮🇩</p>
+                         <p class="text-sm text-gray-600 mt-2">Powerstay Matte Powder Foundation memberikan hasil akhir matte yang sempurna dan tahan lama.</p>
+                     </div>
+                     <div class="bg-pink-50 rounded-lg shadow-lg p-6 text-center smooth-transform">
+                         <img src="Lipstick.png" class="mx-auto mb-4 h-32 w-32 object-contain">
+                         <h4 class="font-bold text-lg">Lipstick Anti-Transfer</h4>
+                         <p class="text-rose-500 font-semibold">L'Oréal Paris 🇫🇷</p>
+                         <p class="text-sm text-gray-600 mt-2">Infallible Matte Resistance Liquid Lipstick, ringan di bibir dan tidak transfer seharian.</p>
+                     </div>
+                     <div class="bg-pink-50 rounded-lg shadow-lg p-6 text-center smooth-transform">
+                         <img src="cushion.png" class="mx-auto mb-4 h-32 w-32 object-contain">
+                         <h4 class="font-bold text-lg">Cushion Ringan</h4>
+                         <p class="text-rose-500 font-semibold">Somethinc 🇮🇩</p>
+                         <p class="text-sm text-gray-600 mt-2">Copy Paste Breathable Mesh Cushion, base makeup ringan dengan coverage yang bisa di-build.</p>
+                     </div>
+                     <div class="bg-pink-50 rounded-lg shadow-lg p-6 text-center smooth-transform">
+                         <img src="Maskara.png" alt="Maybelline Mascara" class="mx-auto mb-4 h-32 w-32 object-contain">
+                         <h4 class="font-bold text-lg">Mascara Pelentik</h4>
+                         <p class="text-rose-500 font-semibold">Maybelline 🇺🇸</p>
+                         <p class="text-sm text-gray-600 mt-2">Sky High Mascara, memberikan efek bulu mata panjang dan bervolume tanpa menggumpal.</p>
+                     </div>
+                  </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="py-20">
+            <div class="container mx-auto px-6">
+                <h3 class="text-3xl font-bold text-center mb-2">Apa Kata Pengguna Kami?</h3>
+                <p class="text-center text-gray-600 mb-12">Ulasan jujur dari komunitas pecinta make-up Glamour Glow.</p>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-lg smooth-transform border-t-4 border-rose-500">
+                        <div class="flex items-center mb-4">
+                            <span class="text-3xl text-yellow-500 mr-2">★★★★★</span>
+                            <span class="font-semibold text-gray-700">| Sempurna untuk Daily Look!</span>
+                        </div>
+                        <p class="italic text-gray-700 mb-4">"Tutorial **Clean Girl Makeup** sangat mudah diikuti. Produk-produk yang direkomendasikan juga pas dan ringan. Sekarang jadi andalan saya setiap hari!"</p>
+                        <div class="text-sm font-medium text-gray-500">— Sinta D., Jakarta</div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-lg shadow-lg smooth-transform border-t-4 border-rose-500">
+                        <div class="flex items-center mb-4">
+                            <span class="text-3xl text-yellow-500 mr-2">★★★★☆</span>
+                            <span class="font-semibold text-gray-700">| Rekomendasi Produk Bermanfaat</span>
+                        </div>
+                        <p class="italic text-gray-700 mb-4">"Cushion Somethinc yang direkomendasikan benar-benar bagus! Awalnya ragu, tapi ternyata se-ringan itu di kulit. Terima kasih Glamour Glow atas tipsnya."</p>
+                        <div class="text-sm font-medium text-gray-500">— Rina P., Bandung</div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-lg shadow-lg smooth-transform border-t-4 border-rose-500">
+                        <div class="flex items-center mb-4">
+                            <span class="text-3xl text-yellow-500 mr-2">★★★★★</span>
+                            <span class="font-semibold text-gray-700">| Detail Look yang Jelas!</span>
+                        </div>
+                        <p class="italic text-gray-700 mb-4">"Saya mencoba **Arabian Look** untuk acara pesta. Langkah-langkah di modal sangat detail, terutama tips eyeliner-nya! Hasilnya super *flawless* dan banyak yang memuji."</p>
+                        <div class="text-sm font-medium text-gray-500">— Maya K., Surabaya</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       <section id="cta-produk" class="py-20 bg-white">
+    <div class="container mx-auto px-6 text-center">
+        <h3 class="text-3xl font-bold text-center mb-2">Masuk Ke Toko</h3>
+        <p class="text-center text-gray-600 mb-12">Kunjungi halaman belanja kami yang datanya diambil dari API publik.</p>
+        
+        <a href="shop.html" 
+           target="_blank" rel="noopener noreferrer"
+           class="bg-rose-500 hover:bg-rose-600 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300 shadow-lg hover:shadow-xl smooth-transform inline-block">
+           Belanja
+        </a>
+    </div>
+</section>
+
+                 </div>
+            </div>
+        </section>
+        <section id="contact" class="py-20 bg-rose-100">
+            <div class="container mx-auto px-6 text-center">
+                <h3 class="text-3xl font-bold mb-4">Hubungi Kami</h3>
+                <p class="text-gray-700 max-w-xl mx-auto mb-8">Punya pertanyaan, saran, atau ingin berkolaborasi? Jangan ragu untuk menghubungi kami melalui media sosial.</p>
+                <div class="flex justify-center space-x-6">
+                    <a href="#" class="text-rose-500 hover:text-rose-700 transition-colors">
+                        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12.315 2c-4.42 0-8 3.58-8 8a8.003 8.003 0 005.052 7.425c.374.068.512-.162.512-.36 0-.176-.007-1.02-.01-1.802-3.28.71-3.974-1.41-3.974-1.41-.34-1.025-1.022-1.29-1.022-1.29-.685-.467.052-.458.052-.458.756.052 1.153.775 1.153.775.67 1.15 1.763.818 2.193.625.068-.487.264-.818.475-1.006-1.67-.19-3.424-.834-3.424-3.715 0-.82.29-1.49.775-2.015-.078-.19-.335-1.02.075-2.015 0 0 .633-.203 2.075.775.6-.167 1.243-.25 1.88-.253.637.003 1.28.086 1.88.253 1.44-1.04 2.073-.775 2.073-.775.412 1.05.153 1.825.078 2.015.486.525.774 1.195.774 2.015 0 2.89-1.756 3.525-3.434 3.715.27.234.512.7.512 1.41 0 1.02-.01 1.84-.01 2.09 0 .198.137.43.518.36A8.003 8.003 0 0020.315 10c0-4.42-3.58-8-8-8z" clip-rule="evenodd" /></svg>
+                    </a>
+                    <a href="#" class="text-rose-500 hover:text-rose-700 transition-colors">
+                        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.62 10.59c.67 0 1.22.55 1.22 1.22s-.55 1.22-1.22 1.22h-1.47v3.25c0 .67-.55 1.22-1.22 1.22s-1.22-.55-1.22-1.22v-3.25H9.95c-.67 0-1.22-.55-1.22-1.22s.55-1.22 1.22-1.22h1.76V7.33c0-1.76 1.44-3.2 3.2-3.2h.17c.67 0 1.22.55 1.22 1.22s-.55 1.22-1.22 1.22h-.17c-.42 0-.76.34-.76.76v3.26h1.47z" /></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 Glamour Glow. All Rights Reserved.</p>
+            <p class="text-sm text-gray-400 mt-2">Dibuat dengan ❤️ untuk para pecinta make-up.</p>
+        </div>
+    </footer>
+
+    <div id="makeupModal" class="hidden fixed inset-0 z-50 overflow-y-auto">
+        <div class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+            <div id="modal-overlay" class="fixed inset-0 bg-gray-500 bg-opacity-75 modal-overlay"></div>
+            
+            <div class="inline-block align-bottom bg-white rounded-lg text-left overflow-hidden shadow-xl transform sm:my-8 sm:align-middle sm:max-w-3xl sm:w-full modal-content">
+                <div class="bg-white px-4 pt-5 pb-4 sm:p-6 sm:pb-4">
+                    <div class="sm:flex sm:items-start">
+                        <div class="mt-3 text-center sm:mt-0 sm:ml-4 sm:text-left w-full">
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-2xl leading-6 font-bold text-rose-500" id="modal-title">Nama Makeup Look</h3>
+                                <button id="closeModal" class="text-gray-400 hover:text-gray-600 text-3xl">&times;</button>
+                            </div>
+                            <div class="mt-4 grid grid-cols-1 gap-6">
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-2">Alat yang Dibutuhkan:</h4>
+                                    <div id="modal-tools" class="text-sm text-gray-600 space-y-2"></div>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-2">Tutorial Langkah-demi-Langkah:</h4>
+                                    <div id="modal-tutorial" class="text-sm text-gray-600 space-y-2"></div>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-2">Rekomendasi Produk:</h4>
+                                    <div id="modal-products" class="text-sm text-gray-600 space-y-2"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const makeupData = {
+                'Latina Makeup': {
+                    tools: `
+                        <ul class="list-disc list-inside">
+                            <li>Beauty Sponge / Spons Makeup</li>
+                            <li>Powder Puff</li>
+                            <li>Kuas Kontur (Contour Brush)</li>
+                            <li>Kuas Eyeliner Sudut (Angled Brush)</li>
+                        </ul>`,
+                    tutorial: `
+                        <ol class="list-decimal list-inside">
+                            <li><strong>Base Kuat:</strong> Gunakan foundation full-coverage dan lakukan 'baking' di bawah mata dengan bedak tabur.</li>
+                            <li><strong>Kontur Tajam:</strong> Aplikasikan contour di bawah tulang pipi dan rahang untuk menonjolkan fitur wajah.</li>
+                            <li><strong>Alis Tegas:</strong> Bingkai dan isi alis agar terlihat penuh dan rapi.</li>
+                            <li><strong>Mata Dramatis:</strong> Buat winged eyeliner yang tajam dan gunakan eyeshadow warna hangat (cokelat/oranye).</li>
+                            <li><strong>Bibir Nude:</strong> Bingkai bibir dengan lip liner cokelat, lalu isi dengan lipstik nude matte.</li>
+                        </ol>`,
+                    products: `
+                        <ul class="list-disc list-inside">
+                            <li><strong>Foundation:</strong> Maybelline Fit Me Matte + Poreless 🇺🇸</li>
+                            <li><strong>Contour:</strong> Make Over Face Contour Kit 🇮🇩</li>
+                            <li><strong>Eyeliner:</strong> Wardah EyeXpert Optimum Hi-Black Liner 🇮🇩</li>
+                            <li><strong>Lipstick:</strong> L'Oréal Infallible Pro-Matte Liquid Lipstick 🇫🇷</li>
+                        </ul>`
+                },
+                'Arabian Look': {
+                    tools: `
+                        <ul class="list-disc list-inside">
+                            <li>Kuas Baur (Blending Brush)</li>
+                            <li>Kuas Smudge (Smudger Brush)</li>
+                            <li>Penjepit Bulu Mata</li>
+                            <li>Kuas Foundation</li>
+                        </ul>`,
+                    tutorial: `
+                        <ol class="list-decimal list-inside">
+                            <li><strong>Mata Fokus Utama:</strong> Gunakan eyeshadow gelap (hitam/biru tua) untuk smokey eye.</li>
+                            <li><strong>Eyeliner 'Elongated':</strong> Buat eyeliner yang panjang dan tajam di sudut dalam dan luar mata.</li>
+                            <li><strong>Bulu Mata Badai:</strong> Pakai bulu mata palsu yang tebal dan lentik.</li>
+                            <li><strong>Base Flawless:</strong> Pastikan base makeup menutupi semua noda dengan sempurna.</li>
+                            <li><strong>Bibir Netral:</strong> Pilih warna lipstik matte yang tidak terlalu mencolok.</li>
+                        </ol>`,
+                    products: `
+                        <ul class="list-disc list-inside">
+                            <li><strong>Eyeshadow:</strong> Sleek MakeUP i-Divine Palette 🇬🇧</li>
+                            <li><strong>Eyeliner:</strong> Maybelline Hyper-Sharp Eyeliner 🇺🇸</li>
+                            <li><strong>Foundation:</strong> Revlon ColorStay Foundation 🇺🇸</li>
+                            <li><strong>Lip Cream:</strong> Implora Urban Lip Cream Matte 🇮🇩</li>
+                        </ul>`
+                },
+                'Baddie Makeup': {
+                    tools: `
+                        <ul class="list-disc list-inside">
+                            <li>Spoolie / Sikat Alis</li>
+                            <li>Kuas Eyeliner Sudut (Angled Brush)</li>
+                            <li>Kuas Blush On</li>
+                            <li>Kuas Bibir (Lip Brush)</li>
+                        </ul>`,
+                    tutorial: `
+                        <ol class="list-decimal list-inside">
+                            <li><strong>Kulit Super Matte:</strong> Gunakan primer dan foundation matte. Baking adalah kunci!</li>
+                            <li><strong>Alis 'Feathery':</strong> Sikat alis ke atas dan isi bagian yang kosong.</li>
+                            <li><strong>'Foxy Eyes':</strong> Tarik eyeliner dan eyeshadow ke arah pelipis untuk efek mata terangkat.</li>
+                            <li><strong>Blush On Tinggi:</strong> Aplikasikan blush on di atas tulang pipi.</li>
+                            <li><strong>Bibir Glossy:</strong> Overline bibir dengan lip liner, isi dengan lip cream, dan lapisi dengan lip gloss tebal.</li>
+                        </ol>`,
+                    products: `
+                        <ul class="list-disc list-inside">
+                            <li><strong>Foundation:</strong> Somethinc Copy Paste Cushion 🇮🇩</li>
+                            <li><strong>Eyeliner:</strong> Pinkflash OhMyLine Eyeliner 🇨🇳</li>
+                            <li><strong>Alis:</strong> Wardah Instaperfect Browfessional 3D Brow Mascara 🇮🇩</li>
+                            <li><strong>Lip Gloss:</strong> Emina Glossy Stain 🇮🇩</li>
+                        </ul>`
+                },
+                'Douyin Makeup': {
+                    tools: `
+                        <ul class="list-disc list-inside">
+                            <li>Kuas Presisi Kecil (untuk glitter)</li>
+                            <li>Kuas Blush On</li>
+                            <li>Spons Makeup</li>
+                            <li>Cotton Bud (untuk merapikan)</li>
+                        </ul>`,
+                    tutorial: `
+                        <ol class="list-decimal list-inside">
+                            <li><strong>Kulit Bening (Glass Skin):</strong> Campurkan liquid highlighter dengan foundation atau BB cream.</li>
+                            <li><strong>Mata Berkilau:</strong> Fokuskan glitter di tengah kelopak mata dan di bawah mata (aegyo-sal).</li>
+                            <li><strong>Eyeliner Tipis:</strong> Buat eyeliner lurus dan tipis, hanya di ujung mata.</li>
+                            <li><strong>Blush 'Mabuk':</strong> Aplikasikan blush di bawah mata dan di ujung hidung.</li>
+                            <li><strong>Bibir Gradasi:</strong> Gunakan lip tint di bagian dalam bibir dan baurkan ke luar.</li>
+                        </ol>`,
+                    products: `
+                        <ul class="list-disc list-inside">
+                            <li><strong>Base:</strong> Emina BB Cream 🇮🇩</li>
+                            <li><strong>Glitter:</strong> Pinkflash Duo Effect Eyeshadow 🇨🇳</li>
+                            <li><strong>Highlighter:</strong> Somethinc Immortal Highlighter 🇮🇩</li>
+                            <li><strong>Lip Tint:</strong> Wardah Everyday Cheek and Lip Tint 🇮🇩</li>
+                        </ul>`
+                },
+                'Thai Makeup': {
+                    tools: `
+                        <ul class="list-disc list-inside">
+                            <li>Sikat Alis / Spoolie</li>
+                            <li>Kuas Bedak (Powder Brush)</li>
+                            <li>Kuas Eyeshadow Kecil</li>
+                            <li>Spons Makeup</li>
+                        </ul>`,
+                    tutorial: `
+                        <ol class="list-decimal list-inside">
+                            <li><strong>Base Matte Sempurna:</strong> Gunakan bedak padat untuk mengunci foundation.</li>
+                            <li><strong>Alis Lengkung & Berserat:</strong> Buat lengkungan alis yang tinggi dan gambar serat-serat rambut.</li>
+                            <li><strong>Mata Natural:</strong> Pakai eyeshadow cokelat matte dan eyeliner tipis.</li>
+                            <li><strong>Kontur & Blush Jelas:</strong> Lakukan kontur dan gunakan blush on warna oranye/peach.</li>
+                            <li><strong>Bibir Ombre Matte:</strong> Gunakan concealer di pinggir bibir dan lipstik di tengah.</li>
+                        </ol>`,
+                    products: `
+                        <ul class="list-disc list-inside">
+                            <li><strong>Bedak:</strong> Pixy Two Way Cake Perfect Fit 🇮🇩</li>
+                            <li><strong>Alis:</strong> Implora Eyebrow Pencil 🇮🇩</li>
+                            <li><strong>Blush On:</strong> Emina Cheek Lit Pressed Blush 🇮🇩</li>
+                            <li><strong>Lip Cream:</strong> Make Over Intense Matte Lip Cream 🇮🇩</li>
+                        </ul>`
+                },
+                'Soft Glam Makeup': {
+                    tools: `
+                        <ul class="list-disc list-inside">
+                            <li>Kuas Baur Bulu Halus (Fluffy Blending Brush)</li>
+                            <li>Kuas Kipas (Fan Brush) untuk highlighter</li>
+                            <li>Penjepit Bulu Mata</li>
+                            <li>Kuas Foundation</li>
+                        </ul>`,
+                    tutorial: `
+                        <ol class="list-decimal list-inside">
+                            <li><strong>Base Luminous:</strong> Gunakan foundation dengan hasil akhir dewy/satin.</li>
+                            <li><strong>Eyeshadow Terbaur:</strong> Baurkan eyeshadow warna hangat (peach, cokelat muda) hingga tidak ada garis kasar.</li>
+                            <li><strong>Highlight Natural:</strong> Aplikasikan highlighter di titik tertinggi wajah secara tipis.</li>
+                            <li><strong>Bulu Mata Natural:</strong> Cukup lentikkan dan pakai maskara.</li>
+                            <li><strong>Bibir Pink Nude:</strong> Pilih lipstik dengan warna yang mendekati warna bibir.</li>
+                        </ol>`,
+                    products: `
+                        <ul class="list-disc list-inside">
+                            <li><strong>Foundation:</strong> Wardah Exclusive Liquid Foundation 🇮🇩</li>
+                            <li><strong>Eyeshadow:</strong> Make Over Powerstay Eye Palette 🇮🇩</li>
+                            <li><strong>Mascara:</strong> Maybelline Lash Sensational 🇺🇸</li>
+                            <li><strong>Lipstick:</strong> L'Oréal Color Riche Matte Lipstick 🇫🇷</li>
+                        </ul>`
+                },
+                'Clean Girl Makeup': {
+                    tools: `
+                        <ul class="list-disc list-inside">
+                            <li>Sikat Alis / Spoolie</li>
+                            <li>Jari Tangan (untuk aplikasi cream blush)</li>
+                            <li>Penjepit Bulu Mata</li>
+                            <li>Spons Makeup (untuk meratakan concealer)</li>
+                        </ul>`,
+                    tutorial: `
+                        <ol class="list-decimal list-inside">
+                            <li><strong>Fokus Skincare:</strong> Pastikan kulit sangat lembap sebelum makeup. Wajib pakai sunscreen!</li>
+                            <li><strong>Base Minimalis:</strong> Hanya gunakan concealer di area yang dibutuhkan.</li>
+                            <li><strong>Alis Disisir Rapi:</strong> Sikat alis ke atas menggunakan brow gel bening.</li>
+                            <li><strong>Blush & Lip Tint:</strong> Gunakan cream blush atau lip tint di pipi dan bibir agar terlihat natural.</li>
+                            <li><strong>Tanpa Eyeliner:</strong> Cukup jepit bulu mata dan gunakan sedikit maskara.</li>
+                        </ol>`,
+                    products: `
+                        <ul class="list-disc list-inside">
+                            <li><strong>Sunscreen:</strong> Azarine Hydrasoothe Sunscreen Gel 🇮🇩</li>
+                            <li><strong>Concealer:</strong> Somethinc Wake Me Up HD Blur Full Coverage Concealer 🇮🇩</li>
+                            <li><strong>Brow Gel:</strong> Emina Squeeze Me Up Browcara 🇮🇩</li>
+                            <li><strong>Lip Tint:</strong> Implora Cheek & Liptint 🇮🇩</li>
+                        </ul>`
+                        
+                },              
+                'strawbery make-up': {
+                    tools: `
+                        <ul class="list-disc list-inside">
+                            <li>Sikat Alis / Spoolie</li>
+                            <li>Jari Tangan (untuk aplikasi cream blush)</li>
+                            <li>Penjepit Bulu Mata</li>
+                            <li>Spons Makeup (untuk meratakan concealer)</li>
+                        </ul>`,
+                    tutorial: `
+                        <ol class="list-decimal list-inside">
+                            <li><strong>Fokus Skincare:</strong> Gunakan toner moisturizer untuk membuat kulit menjadi lembab. Wajib pakai sunscreen!</li>
+                            <li><strong>Base Minimalis:</strong> Tambahkan concealer dan cushion tipis di seluruh area wajah.</li>
+                            <li><strong>Alis Disisir Rapi:</strong> Sikat alis ke atas menggunakan brow gel bening, jepit bulu mata lalu gunakan maskara.</li>
+                            <li><strong>Blush & Lip Tint:</strong> selanjutnya aplikasikan cream blush atau lip tint di pipi dan bibir agar terlihat segar seperti strawberry.</li>
+                            <li><strong>Tanpa Eyeliner:</strong> buat fake frackless dibagian hidung hingga pipi, dan terakhir lock make-up dengan menggunakan setting sprei.</li>
+                        </ol>`,
+                    products: `
+                        <ul class="list-disc list-inside">
+                            <li><strong>toner:</strong> Azarine moisturizer dan Hydrasoothe Sunscreen Gel 🇮🇩</li>
+                            <li><strong>sunscreen:</strong> Azarine moisturizer dan Hydrasoothe Sunscreen Gel 🇮🇩</li>
+                            <li><strong>Brow Gel:</strong> Emina Squeeze Me Up Browcara 🇮🇩</li>
+                            <li><strong>blush on:</strong> tavi Cheek 🇮🇩</li>
+                            <li><strong>Concealer:</strong> Somethinc Wake Me Up HD Blur Full Coverage Concealer 🇮🇩</li>
+                            <li><strong>Brow Gel:</strong> Emina Squeeze Me Up Browcara 🇮🇩</li>
+                            <li><strong>Lip Tint:</strong> Liptint dari maybelline 🇮🇩</li>
+                            <li><strong>Setting sprei:</strong> sea make-up 🇮🇩</li>
+                        </ul>`
+                        
+                }
+                
+            };
+
+            const modal = document.getElementById('makeupModal');
+            const modalOverlay = document.getElementById('modal-overlay');
+            const closeModalBtn = document.getElementById('closeModal');
+            const cards = document.querySelectorAll('.makeup-look-card');
+
+            const openModal = (look) => {
+                const data = makeupData[look];
+                if (!data) return;
+
+                document.getElementById('modal-title').innerText = look;
+                document.getElementById('modal-tools').innerHTML = data.tools;
+                document.getElementById('modal-tutorial').innerHTML = data.tutorial;
+                document.getElementById('modal-products').innerHTML = data.products;
+
+                modal.classList.remove('hidden');
+            };
+
+            const closeModal = () => {
+                modal.classList.add('hidden');
+            };
+
+            cards.forEach(card => {
+                card.addEventListener('click', () => {
+                    const look = card.getAttribute('data-look');
+                    openModal(look);
+                });
+            });
+
+            closeModalBtn.addEventListener('click', closeModal);
+            modalOverlay.addEventListener('click', closeModal);
+
+        });
+    </script>
+</body>
+</html>
+<script>
